@@ -4,6 +4,7 @@ import '@fontsource/gloock';
 import '@fontsource-variable/hanken-grotesk';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
+import { StructuredData } from '@/components/structured-data';
 import './globals.css';
 
 // Adresse publique du site : base des URL canoniques de chaque page
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="fr">
       <body>
+        <StructuredData />
         <a className="skip" href="#contenu">
           Aller au contenu
         </a>

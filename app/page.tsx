@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: 'Maison Vanille | Pâtisserie et viennoiserie à Antananarivo',
   description:
     'Pâtisserie et viennoiserie à Ankorondrano, Antananarivo : croissants dès 6 h 30, éclairs et tartes parfumés à la vanille de Madagascar.',
+  alternates: { canonical: '/' },
 };
 
 /** Les heures de sortie du four : une vraie séquence, d'où la frise. */

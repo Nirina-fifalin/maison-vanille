@@ -1,8 +1,13 @@
 import type { Metadata } from 'next';
 import { MAISON } from '@/lib/maison';
 
-// Version 1 : pas de meta description ni de données structurées (défauts volontaires).
-export const metadata: Metadata = { title: 'Nous trouver' };
+// Version 1 : pas de données structurées (ajoutées à la vague 2).
+export const metadata: Metadata = {
+  title: 'Nous trouver',
+  description:
+    'Maison Vanille, Lot IVG 12, Ankorondrano, Antananarivo : adresse, horaires d’ouverture du lundi au dimanche et téléphone.',
+  alternates: { canonical: '/nous-trouver' },
+};
 
 export default function NousTrouverPage() {
   return (

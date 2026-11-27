@@ -6,8 +6,9 @@ import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
 import './globals.css';
 
-// Version 1 : pas de description par défaut, seule l'accueil en a une (défaut volontaire).
+// Adresse publique du site : base des URL canoniques de chaque page
 export const metadata: Metadata = {
+  metadataBase: new URL('https://maison-vanille-navy.vercel.app'),
   title: { default: 'Maison Vanille', template: '%s | Maison Vanille' },
 };
 

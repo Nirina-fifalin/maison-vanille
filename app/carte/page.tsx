@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
 import { ariary, MENU } from '@/lib/maison';
 
-// Version 1 : pas de meta description sur cette page (défaut volontaire).
-export const metadata: Metadata = { title: 'La carte' };
+export const metadata: Metadata = {
+  title: 'La carte',
+  description:
+    'Croissants, pains au chocolat, mofo gasy, éclairs et tartes à la vanille de Madagascar : la carte et les prix de Maison Vanille à Ankorondrano.',
+  alternates: { canonical: '/carte' },
+};
 
 export default function CartePage() {
   return (

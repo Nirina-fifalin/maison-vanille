@@ -17,6 +17,8 @@ export interface MenuItem {
   detail: string;
   price: number; // ariary
   image?: string;
+  /** Texte alternatif de l'illustration : ce qu'elle représente. */
+  imageAlt?: string;
 }
 
 export interface MenuSection {
@@ -30,18 +32,18 @@ export const MENU: MenuSection[] = [
     title: 'Viennoiseries',
     intro: 'Pétries la veille, cuites à partir de 6 h 30.',
     items: [
-      { name: 'Croissant', detail: 'Beurre doux, feuilletage en trois tours', price: 2500, image: '/carte/croissant.svg' },
-      { name: 'Pain au chocolat', detail: 'Deux barres de chocolat noir', price: 3000, image: '/carte/pain-au-chocolat.svg' },
+      { name: 'Croissant', detail: 'Beurre doux, feuilletage en trois tours', price: 2500, image: '/carte/croissant.svg', imageAlt: 'Dessin d’un croissant' },
+      { name: 'Pain au chocolat', detail: 'Deux barres de chocolat noir', price: 3000, image: '/carte/pain-au-chocolat.svg', imageAlt: 'Dessin d’un pain au chocolat avec sa barre de chocolat' },
       { name: 'Brioche à la vanille', detail: 'Mie filante, sucre perlé', price: 3500 },
-      { name: 'Mofo gasy (5 pièces)', detail: 'Galettes de riz au lait de coco, servies tièdes', price: 2000, image: '/carte/mofo-gasy.svg' },
+      { name: 'Mofo gasy (5 pièces)', detail: 'Galettes de riz au lait de coco, servies tièdes', price: 2000, image: '/carte/mofo-gasy.svg', imageAlt: 'Dessin de trois mofo gasy, galettes de riz rondes' },
     ],
   },
   {
     title: 'Pâtisseries',
     intro: 'Toutes nos crèmes sont infusées à la vanille Bourbon de la SAVA.',
     items: [
-      { name: 'Éclair vanille', detail: 'Crème pâtissière, glaçage blanc', price: 6000, image: '/carte/eclair.svg' },
-      { name: 'Tarte au citron', detail: 'Citrons de Mananjary, meringue brûlée', price: 6500, image: '/carte/tarte.svg' },
+      { name: 'Éclair vanille', detail: 'Crème pâtissière, glaçage blanc', price: 6000, image: '/carte/eclair.svg', imageAlt: 'Dessin d’un éclair glacé' },
+      { name: 'Tarte au citron', detail: 'Citrons de Mananjary, meringue brûlée', price: 6500, image: '/carte/tarte.svg', imageAlt: 'Dessin d’une tarte au citron meringuée' },
       { name: 'Gâteau au chocolat (part)', detail: 'Chocolat noir 70 %, cœur fondant', price: 7000 },
       { name: 'Millefeuille', detail: 'Crème diplomate à la vanille', price: 7500 },
     ],

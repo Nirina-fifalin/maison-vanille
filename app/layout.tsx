@@ -11,6 +11,15 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://maison-vanille-navy.vercel.app'),
   title: { default: 'Maison Vanille', template: '%s | Maison Vanille' },
+  // Aperçu lors d'un partage (Facebook, WhatsApp…) : repris sur toutes les pages
+  openGraph: {
+    type: 'website',
+    locale: 'fr_FR',
+    siteName: 'Maison Vanille',
+    title: 'Maison Vanille, pâtisserie et viennoiserie à Antananarivo',
+    description:
+      'Croissants dès 6 h 30, éclairs et tartes à la vanille de Madagascar, gâteaux d’anniversaire sur commande à Ankorondrano.',
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

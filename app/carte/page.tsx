@@ -22,9 +22,8 @@ export default function CartePage() {
           <ul className="slate">
             {section.items.map((item) => (
               <li key={item.name}>
-                {/* Version 1 : illustrations sans texte alternatif (défaut volontaire) */}
                 {item.image ? (
-                  <img src={item.image} width={72} height={54} />
+                  <img src={item.image} alt={item.imageAlt ?? item.name} width={72} height={54} />
                 ) : (
                   <span className="slate-blank" />
                 )}

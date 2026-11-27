@@ -1,0 +1,434 @@
+/* Maison Vanille — palette tirée de la fleur et de la gousse de vanille */
+:root {
+  --fleur: #eef0c8;
+  --lait: #fbfbf2;
+  --gousse: #3a2418;
+  --gousse-soft: #6b5446;
+  --feuille: #4e6b3a;
+  --caramel: #b8742a;
+  --display: 'Gloock', 'Times New Roman', serif;
+  --text: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --gutter: clamp(20px, 5vw, 64px);
+  --measure: 62ch;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--fleur);
+  color: var(--gousse);
+  font: 400 17px/1.6 var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 44px);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--feuille);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--feuille);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 16px;
+  top: 16px;
+  background: var(--lait);
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+/* en-tête */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding: 24px var(--gutter);
+}
+
+.brand {
+  font-family: var(--display);
+  font-size: 24px;
+  color: var(--gousse);
+  text-decoration: none;
+}
+
+.site-header ul {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header nav a {
+  color: var(--gousse);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.site-header nav a:hover {
+  text-decoration: underline;
+}
+
+/* hero : le wordmark est l'image */
+.hero {
+  position: relative;
+  padding: clamp(24px, 6vw, 72px) var(--gutter) clamp(56px, 9vw, 120px);
+  overflow: hidden;
+}
+
+.wordmark {
+  position: relative;
+  display: grid;
+  font-size: clamp(88px, 19vw, 300px);
+  line-height: 0.82;
+  letter-spacing: -0.045em;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.wordmark span:last-child {
+  padding-left: 0.42em;
+}
+
+.pod {
+  position: absolute;
+  inset: 4% 0 auto 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.pod-line {
+  fill: none;
+  stroke: var(--caramel);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 2.4s cubic-bezier(0.65, 0, 0.35, 1) 0.3s forwards;
+}
+
+.pod-line-thin {
+  stroke-width: 3;
+  opacity: 0.55;
+  animation-delay: 0.6s;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pod-line {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-text {
+  position: relative;
+  max-width: 34ch;
+  font-size: clamp(19px, 2vw, 23px);
+  line-height: 1.5;
+}
+
+.actions {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: var(--gousse);
+  color: var(--lait);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #2a1910;
+}
+
+.button-quiet {
+  background: transparent;
+  color: var(--gousse);
+  box-shadow: inset 0 0 0 1.5px var(--gousse);
+}
+
+.button-quiet:hover {
+  background: var(--lait);
+}
+
+/* frise des fournées : la seule séquence numérotée du site */
+.band {
+  background: var(--gousse);
+  color: var(--fleur);
+  padding: clamp(48px, 7vw, 88px) var(--gutter);
+}
+
+.timeline {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+
+.timeline li {
+  border-top: 2px solid var(--caramel);
+  padding-top: 16px;
+}
+
+.timeline .time {
+  display: block;
+  font-family: var(--display);
+  font-size: 48px;
+  line-height: 1;
+  color: var(--caramel);
+  margin-bottom: 10px;
+}
+
+.timeline p {
+  max-width: 30ch;
+}
+
+.split,
+.visit {
+  padding: clamp(48px, 7vw, 96px) var(--gutter);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 24px 64px;
+}
+
+.prose {
+  display: grid;
+  gap: 16px;
+  max-width: var(--measure);
+}
+
+.visit {
+  background: var(--lait);
+  display: grid;
+  gap: 16px;
+}
+
+.visit p {
+  max-width: var(--measure);
+}
+
+/* pages intérieures */
+.page {
+  padding: clamp(24px, 5vw, 56px) var(--gutter) clamp(56px, 8vw, 104px);
+  max-width: 1080px;
+}
+
+.page h1 {
+  font-size: clamp(56px, 10vw, 128px);
+  letter-spacing: -0.035em;
+}
+
+.lead {
+  font-size: 21px;
+  margin: 16px 0 40px;
+  max-width: 40ch;
+}
+
+/* la carte, lue comme une ardoise : nom ........ prix */
+.menu-section {
+  margin-top: 56px;
+}
+
+.menu-head {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.menu-head p {
+  color: var(--gousse-soft);
+}
+
+.slate {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(58, 36, 24, 0.25);
+}
+
+.slate li {
+  display: grid;
+  grid-template-columns: 72px minmax(0, auto) 1fr auto;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(58, 36, 24, 0.25);
+}
+
+.slate img,
+.slate-blank {
+  width: 72px;
+  height: 54px;
+}
+
+.slate-text {
+  display: grid;
+}
+
+.slate-name {
+  font-weight: 600;
+}
+
+.slate-detail {
+  color: var(--gousse-soft);
+  font-size: 15px;
+}
+
+.slate-dots {
+  align-self: end;
+  margin-bottom: 8px;
+  border-bottom: 2px dotted rgba(58, 36, 24, 0.35);
+}
+
+.slate-price {
+  font-family: var(--display);
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.visit-grid h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.visit-grid section {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+address {
+  font-style: normal;
+}
+
+.hours {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.hours div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.hours dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* pied de page */
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  padding: 40px var(--gutter);
+  background: var(--gousse);
+  color: var(--fleur);
+  font-size: 15px;
+}
+
+.site-footer a {
+  color: var(--fleur);
+}
+
+.footer-name {
+  font-family: var(--display);
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 720px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .slate li {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+  }
+
+  .slate img,
+  .slate-blank {
+    width: 56px;
+    height: 42px;
+  }
+
+  .slate-dots {
+    display: none;
+  }
+}

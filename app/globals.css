@@ -432,3 +432,22 @@ address {
     display: none;
   }
 }
+
+/* étapes d'une commande : vraie séquence, numérotée */
+.steps {
+  margin: 0;
+  padding-left: 1.4em;
+  display: grid;
+  gap: 8px;
+}
+
+.steps li::marker {
+  font-family: var(--display);
+  color: var(--caramel);
+}
+
+.prose h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 8px 0 -8px;
+}

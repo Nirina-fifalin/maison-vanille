@@ -64,6 +64,33 @@ export default function HomePage() {
             Le matin, on vient pour un café au lait et un croissant. L’après-midi, pour une part de
             gâteau au chocolat ou une tarte au citron à emporter.
           </p>
+          <p>
+            Cette vanille se reconnaît à ses notes de cacao et de fruits secs. Nous la dosons
+            légèrement, pour qu’elle accompagne le beurre et le chocolat sans les masquer. Les gousses
+            déjà infusées sont séchées une seconde fois, puis broyées dans le sucre que nous
+            saupoudrons sur les brioches : rien ne se perd.
+          </p>
+        </div>
+      </section>
+
+      <section className="split" aria-labelledby="midi">
+        <h2 id="midi">Le midi, aussi</h2>
+        <div className="prose">
+          <p>
+            De 11 h 30 à 14 h, la vitrine laisse de la place au salé : assiette composée avec les
+            crudités du marché et du poulet rôti, sandwich jambon-fromage sur notre baguette, quiche
+            du jour. On l’accompagne d’un jus de fruits frais pressé à la commande, mangue ou ananas
+            selon la saison.
+          </p>
+          <p>
+            Les bureaux d’Ankorondrano commandent souvent pour toute l’équipe : appelez avant 10 h et
+            nous préparons les sachets à l’heure dite, avec la facture au nom de votre société.
+          </p>
+          <p>
+            Le samedi, la carte du midi s’agrandit : tarte salée aux légumes, salade de lentilles
+            d’Antsirabe et, pour le dessert, une part de millefeuille ou d’éclair à la vanille. Les
+            enfants ont droit à un petit pain au lait offert avec chaque assiette.
+          </p>
         </div>
       </section>
 

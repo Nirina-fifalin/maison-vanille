@@ -39,6 +39,18 @@ export default function CartePage() {
           </ul>
         </section>
       ))}
+      <section className="menu-section prose" aria-labelledby="allergenes">
+        <h2 id="allergenes">Allergènes et commandes</h2>
+        <p>
+          Nos viennoiseries et pâtisseries contiennent du gluten, du beurre et des œufs ; les tartes
+          et les éclairs contiennent aussi du lait. Demandez-nous la liste détaillée au comptoir : nous
+          la tenons à jour à chaque nouvelle recette.
+        </p>
+        <p>
+          Pour plus de dix pièces ou pour un gâteau entier, passez commande la veille avant 16 h. Les
+          gâteaux d’anniversaire se commandent au moins 48 h à l’avance, voir la page commandes.
+        </p>
+      </section>
     </div>
   );
 }

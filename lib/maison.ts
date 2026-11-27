@@ -47,6 +47,23 @@ export const MENU: MenuSection[] = [
     ],
   },
   {
+    title: 'Le midi',
+    intro: 'Servi de 11 h 30 à 14 h, sur place ou à emporter.',
+    items: [
+      { name: 'Assiette composée', detail: 'Crudités du marché d’Anosibe, œuf, riz parfumé et poulet rôti', price: 12000 },
+      { name: 'Sandwich jambon-fromage', detail: 'Baguette de la maison, beurre demi-sel', price: 8000 },
+      { name: 'Quiche du jour', detail: 'Pâte brisée au beurre, salade verte', price: 9000 },
+    ],
+  },
+  {
+    title: 'Boissons fraîches',
+    intro: 'Pressées à la commande avec les fruits de saison.',
+    items: [
+      { name: 'Jus de fruits frais', detail: 'Mangue, ananas, passion ou corossol selon la saison', price: 5000 },
+      { name: 'Citronnade au gingembre', detail: 'Citron vert, gingembre frais, sucre de canne', price: 4000 },
+    ],
+  },
+  {
     title: 'Boissons chaudes',
     intro: 'Café des hauts plateaux, torréfié à Antsirabe.',
     items: [
